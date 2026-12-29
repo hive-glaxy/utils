@@ -7,7 +7,7 @@ val hasGithubToken = sys.env.contains("GITHUB_TOKEN")
 val publishSettings = if (hasGithubToken) Seq(
   ThisBuild / githubOwner      := "hive-glaxy",
   ThisBuild / githubRepository := "utils"
-) else Seq(credentials := Nil)
+) else Seq(credentials := Nil, githubSuppressPublicationWarning := true)
 
 lazy val root = (project in file("."))
   .settings(publishSettings)
