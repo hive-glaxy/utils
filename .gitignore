@@ -1,0 +1,11 @@
+target/
+build/
+.bloop/
+.bsp/
+.metals/
+sim/
+project/target/
+project/project/
+*.fst
+*.vcd
+*.fst.hier
